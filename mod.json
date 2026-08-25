@@ -1,0 +1,22 @@
+{
+	"geode": "5.9.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "fryy_55.static-orb-scale",
+	"name": "Static Orb Scale",
+	"version": "v1.0.0",
+	"developer": "Fryy_55",
+	"description": "Disables orb pulse and allows to set scale",
+	"tags": [
+		"offline",
+		"customization"
+	],
+	"links": {
+		"source": "https://github.com/Fryy55/static-orb-scale",
+		"community": "https://discord.com/invite/4vqtjfdhTk"
+	}
+}
