@@ -1,16 +1,16 @@
 {
-	"geode": "4.10.2",
+	"geode": "5.9.0",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074",
-		"mac": "2.2074",
-		"ios": "2.2074"
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
 	},
 	"id": "fryy_55.static-orb-scale",
 	"name": "Static Orb Scale",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "Fryy_55",
-	"description": "Disables orb pulse and allows to set scale",
+	"description": "Disables orb pulse and allows to set their scale",
 	"settings": {
 		"orb-scale": {
 			"type": "float",

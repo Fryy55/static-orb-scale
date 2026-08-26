@@ -1,7 +1,11 @@
 # Static Orb Scale
 ###### requested by [WDWiktor](user:10929123)
 
-Disables <cd>pulses</c> <cl>just</c> for <cc>orbs</c>. Also allows you to <cf>customize their final scale</c> in <cs>mod settings</c>
+This mod disables <cd>pulses</c> <cl>*just*</c> for <cc>orbs</c>. It also allows you to <cf>customize their final scale</c> in <cs>**mod settings**</c>
+
+Note that this mod is <ca>purely visual</c> and does <cr>not</c> change hitboxes
+
+Most of the time the scale selected in <cs>settings</c> will <cg>still work</c> with global `No Pulse` mods that apply to <co>all objects</c>, such as hacks from <cl>mod menus</c>
 
 ## Support and Feedback
 You can leave your feedback in the Issues tab or by joining my [Discord server](https://discord.com/invite/4vqtjfdhTk)
